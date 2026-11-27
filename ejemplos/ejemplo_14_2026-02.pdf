@@ -1,0 +1,64 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 2217 >>
+stream
+q 0.88 g BT /F2 64 Tf 0.7071 0.7071 -0.7071 0.7071 95 165 Tm (EJEMPLO INVENTADO) Tj ET Q
+q 1 0.93 0.93 rg 0.75 0 0 RG 2 w 40 690 515 112 re B Q
+BT 0.6 0 0 rg /F2 13 Tf 50 782 Td (FACTURA DE EJEMPLO INVENTADA - NO ES UNA FACTURA REAL) Tj ET
+BT 0.6 0 0 rg /F1 8.6 Tf 50 760 Td (Documento ficticio creado para probar la app Previsión Gas TUR. No tiene validez, no corresponde a) Tj ET
+BT 0.6 0 0 rg /F1 8.6 Tf 50 745 Td (ningún cliente ni suministro y no procede de Comercializadora Regulada ni de ninguna otra empresa.) Tj ET
+BT 0.6 0 0 rg /F1 8.6 Tf 50 730 Td (Todos los datos \(número de factura, CUPS, lecturas, consumos, precios e importes\) son inventados.) Tj ET
+BT 0.6 0 0 rg /F1 8.6 Tf 50 715 Td (Previsión Gas TUR es una app independiente y no oficial, sin relación con ninguna comercializadora.) Tj ET
+BT 0 g /F2 11 Tf 50 660 Td (Nº factura: EJ260000000014) Tj ET
+BT 0 g /F1 10 Tf 50 643 Td (Fecha de emisión: 26.02.2026) Tj ET
+BT 0 g /F1 10 Tf 50 626 Td (Fecha de cargo: 05.03.2026) Tj ET
+BT 0 g /F1 10 Tf 50 609 Td (Titular: Cliente de Ejemplo \(ficticio\)) Tj ET
+BT 0 g /F1 10 Tf 50 592 Td (Dirección de suministro: Calle Inventada 1, 00000 Ciudad de Ejemplo) Tj ET
+BT 0 g /F1 10 Tf 50 575 Td (Código CUPS: ES0000000000000000EJ) Tj ET
+BT 0 g /F1 10 Tf 50 558 Td (Tarifa TUR 1) Tj ET
+BT 0 g /F1 10 Tf 50 524 Td (Gas: Del 19.12.2025 al 20.02.2026) Tj ET
+BT 0 g /F1 10 Tf 50 490 Td (Lectura anterior \(real\) 19.12.25 1038 m³) Tj ET
+BT 0 g /F1 10 Tf 50 473 Td (Lectura actual \(real\) 20.02.26 1122 m³) Tj ET
+BT 0 g /F1 10 Tf 50 456 Td (Consumo m³: 84 m³) Tj ET
+BT 0 g /F1 10 Tf 50 439 Td (Consumo kWh: 84 m³ x 11,050 kWh* 928 kWh) Tj ET
+BT 0 g /F1 10 Tf 50 422 Td (* 1 m³ = 11,050 kWh) Tj ET
+BT 0 g /F1 10 Tf 50 388 Td (Término fijo 63 días 0,177632€/día 11,19€) Tj ET
+BT 0 g /F1 10 Tf 50 371 Td (Consumo gas 928 kWh 0,064500€/kWh 59,86€) Tj ET
+BT 0 g /F1 10 Tf 50 354 Td (Impuesto Especial sobre hidrocarburos 928 kWh 0,002340€/kWh 2,17€) Tj ET
+BT 0 g /F1 10 Tf 50 337 Td (Alquiler de contador 63 días 0,019700€/día 1,24€) Tj ET
+BT 0 g /F1 10 Tf 50 320 Td (Total gas 74,46€) Tj ET
+BT 0 g /F1 10 Tf 50 303 Td (Total IVA 21% 74,46 € 21% 15,64 €) Tj ET
+BT 0 g /F2 11 Tf 50 269 Td (Total a pagar 90,10 €) Tj ET
+
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info << /Title (Factura de ejemplo inventada) >> >>
+startxref
+2725
+%%EOF
